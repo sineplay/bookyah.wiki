@@ -1,5 +1,3 @@
-# Installation on a Linux Web Server (nginx)
-
 If you already have a web server running on nginx, this guide will walk you through setting up BOOKYAH as its own service that will run on your server.
 
 ## Prerequisites
